@@ -1,0 +1,56 @@
+<section class="contact">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Let's Connect</h2>
+      <p class="section-subtitle">Get in touch</p>
+    </div>
+    <div class="contact-content">
+      <div class="contact-info">
+        <div class="info-item">
+          <span class="info-icon">📧</span>
+          <div>
+            <h4>Email</h4>
+            <p>shubham&#64;example.com</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="info-icon">💼</span>
+          <div>
+            <h4>LinkedIn</h4>
+            <p>linkedin.com/in/shubham</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="info-icon">📄</span>
+          <div>
+            <h4>Resume</h4>
+            <p>Download CV</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrapper">
+        <form [formGroup]="contactForm" (ngSubmit)="onSubmit()" class="contact-form glass">
+          <div class="form-group">
+            <label>Name</label>
+            <input type="text" formControlName="name" placeholder="Your name">
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" formControlName="email" placeholder="your@email.com">
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" formControlName="subject" placeholder="Inquiry">
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea formControlName="message" rows="5" placeholder="Your message..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit" [disabled]="isSubmitted">
+            {{ isSubmitted ? 'Message Sent!' : 'Send Message' }}
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

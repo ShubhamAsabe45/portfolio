@@ -1,0 +1,23 @@
+<section class="trust">
+  <div class="container">
+    <div class="trust-header">
+      <h2 class="section-title">At a Glance</h2>
+      <p class="section-subtitle">Professional highlights</p>
+    </div>
+    <div class="trust-stats">
+      <div class="stat-card glass" *ngFor="let stat of stats">
+        <div class="stat-value">{{ stat.value }}</div>
+        <div class="stat-label">{{ stat.label }}</div>
+      </div>
+    </div>
+    <div class="trust-companies">
+      <p class="companies-label">Organizations I've worked with</p>
+      <div class="companies">
+        <div class="company glass" *ngFor="let company of companies">
+          <span class="company-logo">{{ company.logo }}</span>
+          <span class="company-name">{{ company.name }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

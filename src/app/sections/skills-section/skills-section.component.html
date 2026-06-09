@@ -1,0 +1,19 @@
+<section class="skills">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Skills & Technologies</h2>
+      <p class="section-subtitle">My Technical Stack</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-category" *ngFor="let category of categories">
+        <h3 class="category-title">{{ category.label }}</h3>
+        <div class="skill-cards">
+          <div class="skill-card glass" *ngFor="let skill of getSkillsByCategory(category.key)">
+            <span class="skill-icon">{{ skill.icon }}</span>
+            <span class="skill-name">{{ skill.name }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,42 @@
+<section class="about">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-subtitle">Building Enterprise-Grade Solutions</p>
+    </div>
+    <div class="about-content">
+      <div class="about-text">
+        <p>
+          I'm an enterprise Angular developer with 3.6+ years of experience in the fintech and banking sector.
+          My expertise lies in building scalable, secure, and high-performance applications for digital lending,
+          loan management systems, and IPO workflows.
+        </p>
+        <p>
+          I specialize in Angular enterprise architecture, REST API integration, RxJS, Angular Material,
+          and performance optimization. I have a proven track record of delivering mission-critical systems
+          that handle millions of transactions.
+        </p>
+        <div class="strengths">
+          <div class="strength-item">
+            <span class="strength-icon">🏗️</span>
+            <span>Enterprise Architecture</span>
+          </div>
+          <div class="strength-item">
+            <span class="strength-icon">🔒</span>
+            <span>Secure Systems</span>
+          </div>
+          <div class="strength-item">
+            <span class="strength-icon">⚡</span>
+            <span>Performance Focused</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card" *ngFor="let stat of stats">
+          <div class="stat-value">{{ stat.value }}</div>
+          <div class="stat-label">{{ stat.label }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

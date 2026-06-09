@@ -1,0 +1,15 @@
+<section class="services">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Core Expertise</h2>
+      <p class="section-subtitle">What I specialize in</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card glass" *ngFor="let item of expertise">
+        <div class="service-icon">{{ item.icon }}</div>
+        <h3 class="service-title">{{ item.title }}</h3>
+        <p class="service-description">{{ item.description }}</p>
+      </div>
+    </div>
+  </div>
+</section>

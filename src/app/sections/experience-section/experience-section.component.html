@@ -1,0 +1,28 @@
+<section class="experience">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Experience</h2>
+      <p class="section-subtitle">My Professional Journey</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item" *ngFor="let exp of experiences; let i = index">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content glass">
+          <div class="timeline-header">
+            <div>
+              <h3 class="company">{{ exp.company }}</h3>
+              <p class="role">{{ exp.role }}</p>
+            </div>
+            <span class="period">{{ exp.period }}</span>
+          </div>
+          <ul class="description">
+            <li *ngFor="let item of exp.description">{{ item }}</li>
+          </ul>
+          <div class="tech-stack">
+            <span class="tech-tag" *ngFor="let tech of exp.technologies">{{ tech }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

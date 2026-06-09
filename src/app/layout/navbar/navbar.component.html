@@ -1,0 +1,20 @@
+<nav class="navbar glass">
+  <div class="container">
+    <div class="nav-brand">
+      <span class="brand-text">
+        <span class="gradient-text">S</span>hubham
+      </span>
+    </div>
+    <div class="nav-links">
+      <button (click)="scrollToSection('hero')" class="nav-link">Home</button>
+      <button (click)="scrollToSection('about')" class="nav-link">About</button>
+      <button (click)="scrollToSection('skills')" class="nav-link">Skills</button>
+      <button (click)="scrollToSection('experience')" class="nav-link">Experience</button>
+      <button (click)="scrollToSection('projects')" class="nav-link">Projects</button>
+      <button (click)="scrollToSection('contact')" class="nav-link cta">Contact</button>
+      <button (click)="toggleTheme()" class="nav-link theme-btn">
+        {{ isDark() ? '☀️' : '🌙' }}
+      </button>
+    </div>
+  </div>
+</nav>

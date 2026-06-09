@@ -1,0 +1,53 @@
+:root {
+  --color-bg-primary: #060816;
+  --color-bg-secondary: #0D1224;
+  --color-accent-purple: #7C4DFF;
+  --color-accent-cyan: #00D4FF;
+  --color-accent-green: #00FFA3;
+  --color-text-white: #FFFFFF;
+  --color-text-primary: #A8B2D1;
+  --color-text-muted: #6B7280;
+  --font-primary: 'Inter', sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-primary);
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  color: var(--color-text-white);
+}
+
+code {
+  font-family: var(--font-mono);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, var(--color-accent-purple) 0%, var(--color-accent-cyan) 50%, var(--color-accent-green) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
